@@ -1,5 +1,5 @@
-import { Ionicons } from "@expo/vector-icons";
 import { Tabs } from "expo-router";
+import { ChartColumnIncreasing, Dumbbell } from "lucide-react-native";
 
 const TabsLayout = () => {
   return (
@@ -9,7 +9,7 @@ const TabsLayout = () => {
         options={{
           title: "Routines",
           tabBarIcon: ({ color, size }) => (
-            <Ionicons name="barbell-outline" size={size} />
+            <Dumbbell size={size} color={color}/>
           ),
         }}
       />
@@ -18,10 +18,10 @@ const TabsLayout = () => {
         options={{
           title: "Stats",
           tabBarIcon: ({ color, size }) => (
-            <Ionicons name="bar-chart-outline" size={size} />
+            <ChartColumnIncreasing size={size} color={color}/>
           ),
         }}
-      />
+      /> 
     </Tabs>
   );
 };
