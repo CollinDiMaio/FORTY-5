@@ -3,52 +3,52 @@ import { ChartColumnIncreasing, CirclePlus, ClipboardList, Clock, Dumbbell } fro
 
 const TabsLayout = () => {
   return (
-    <Tabs screenOptions={{ headerShown: false }}>
-      <Tabs.Screen
-        name="index"
-        options={{
-          title: "Routines",
-          tabBarIcon: ({ color, size }) => (
-            <Dumbbell size={size} color={color}/>
-          ),
-        }}
-      />
-      <Tabs.Screen
-        name="stats"
-        options={{
-          title: "Stats",
-          tabBarIcon: ({ color, size }) => (
-            <ChartColumnIncreasing size={size} color={color}/>
-          ),
-        }}
-      /> 
-      <Tabs.Screen
-        name="new"
-        options={{
-          title: "New",
-          tabBarIcon: ({ color, size }) => (
-            <CirclePlus size={size} color={color}/>
-          ),
-        }}
-      /> 
-      <Tabs.Screen
-        name="history"
-        options={{
-          title: "History",
-          tabBarIcon: ({ color, size }) => (
-            <Clock size={size} color={color}/>
-          ),
-        }}
-      /> <Tabs.Screen
-        name="programs"
-        options={{
-          title: "Programs",
-          tabBarIcon: ({ color, size }) => (
-            <ClipboardList size={size} color={color}/>
-          ),
-        }}
-      /> 
-    </Tabs>
+      <Tabs screenOptions={{ headerShown: false, }}>
+        <Tabs.Screen
+          name="index"
+          options={{
+            title: "Routines",
+            tabBarIcon: ({ color, size }) => (
+              <Dumbbell size={size} color={color}/>
+            ),
+          }}
+        />
+        <Tabs.Screen
+          name="stats"
+          options={{
+            title: "Stats",
+            tabBarIcon: ({ color, size }) => (
+              <ChartColumnIncreasing size={size} color={color}/>
+            ),
+          }}
+        /> 
+        <Tabs.Screen
+          name="new"
+          options={{
+            title: "New",
+            tabBarIcon: ({ color, size }) => (
+              <CirclePlus size={size} color={color}/>
+            ),
+          }}
+        /> 
+        <Tabs.Screen
+          name="history"
+          options={{
+            title: "History",
+            tabBarIcon: ({ color, size }) => (
+              <Clock size={size} color={color}/>
+            ),
+          }}
+        /> <Tabs.Screen
+          name="programs"
+          options={{
+            title: "Programs",
+            tabBarIcon: ({ color, size }) => (
+              <ClipboardList size={size} color={color}/>
+            ),
+          }}
+        /> 
+      </Tabs>
   );
 };
 
