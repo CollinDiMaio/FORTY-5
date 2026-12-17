@@ -9,10 +9,10 @@ export default function Header() {
     })
 
     return (
-        <View>
-            <Text className="font-mono text-xl text-red-500 dark:text-white">Liftr</Text>
-            <Text className="dark:text-white">A beautiful day for a workout.</Text>
-            <Text className="dark:text-white">{currentDate}</Text>
+        <View className="flex text-center">
+            <Text className="font-[Roboto] m-3 text-5xl text-center dark:text-white">Liftr</Text>
+            <Text className="p-2 text-3xl dark:text-white">A beautiful day for a workout.</Text>
+            <Text className="p-2 text-3xl dark:text-white">{currentDate}</Text>
         </View>
     );
 }
