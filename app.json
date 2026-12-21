@@ -1,15 +1,16 @@
 {
   "expo": {
-    "name": "Liftr",
-    "slug": "Liftr",
+    "name": "FORTY-5",
+    "slug": "FORTY-5",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "liftr",
+    "scheme": "forty-5",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.anonymous.FORTY5"
     },
     "android": {
       "adaptiveIcon": {
@@ -19,7 +20,8 @@
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
       },
       "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.anonymous.FORTY5"
     },
     "web": {
       "bundler": "metro",
@@ -62,7 +64,6 @@
           "fonts": [
             "node_modules/@expo-google-fonts/emblema-one/400Regular",
             "node_modules/@expo-google-fonts/bungee-hairline/400Regular"
-          
           ]
         }
       ]
