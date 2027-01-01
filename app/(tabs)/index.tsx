@@ -5,13 +5,11 @@ import { SafeAreaView } from "react-native-safe-area-context";
 import Add_Buttton from "../components/add_button";
 
 export default function Index() {
-
   return (
     <View className="">
-      <SafeAreaView className="" >
-        <Add_Buttton />
-        
+      <SafeAreaView className="">
         <Header />
+        <Add_Buttton />
         <Routine_List />
       </SafeAreaView>
     </View>

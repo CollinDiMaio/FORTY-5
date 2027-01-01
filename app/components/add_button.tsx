@@ -1,23 +1,26 @@
 import { Button } from "@/components/ui/button";
-import {
-    DropdownMenu,
-    DropdownMenuTrigger,
-} from "@/components/ui/dropdown-menu";
-import { Text } from "@/components/ui/text";
+import { Host, Icon } from "@expo/ui";
 import { View } from "react-native";
 
-
 export default function Add_Buttton() {
-    return (
-        <View>
-        <DropdownMenu>
-          <DropdownMenuTrigger className="absolute top-20 right-6 p-2 bg-cyan-700 rounded-full">
-            <Button className="flex w-15 h-15 bg-cyan-500 rounded-full">
-              <Text className="text-3xl font-bold self-auto">+</Text>
-            </Button>
-          </DropdownMenuTrigger>
-          
-        </DropdownMenu>
-        </View>
-    );
+  type Open = {
+    isOpen: boolean;
+  };
+  //TODO: nest button in a swith component, create a state for the switch and animate
+  return (
+    <View className="flex-1">
+      <Button className="absolute top-0 right-4 bg-cyan-600 active:bg-cyan-800 w-14 h-14 rounded-full">
+        <Host matchContents>
+          <Icon
+            name={Icon.select({
+              ios: "plus",
+              android: import("@expo/material-symbols/add.xml"),
+            })}
+            size={32}
+            color="white"
+          />
+        </Host>
+      </Button>
+    </View>
+  );
 }
